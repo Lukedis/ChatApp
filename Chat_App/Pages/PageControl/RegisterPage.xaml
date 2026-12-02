@@ -1,0 +1,87 @@
+﻿<local:BasePage
+    x:Class="Chat_App.RegisterPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Chat_App"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    x:Name="Page"
+    Title="Register"
+    d:Height="700"
+    d:Width="700"
+    x:TypeArguments="local:RegisterViewModel"
+    mc:Ignorable="d">
+
+    <!--  x:TypeArguments="local:LoginViewModel"  -->
+    <!--  为泛型类或泛型标记扩展（MarkupExtension）指定类型参数。  -->
+
+    <!--  页面的阴影效果  -->
+    <Border Margin="0,2,0,-2">
+        <Border.Effect>
+            <DropShadowEffect
+                Direction="310"
+                Opacity="0.5"
+                ShadowDepth="10"
+                Color="SlateBlue" />
+        </Border.Effect>
+
+
+        <Grid>
+
+            <!--  登录的页面  -->
+            <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                <StackPanel
+                    Width="400"
+                    Margin="0,0,0,20"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    IsEnabled="{Binding Path=IsEnabledConstrol}"
+                    TextBlock.TextAlignment="Center">
+                    <Border
+                        Margin="50,50,50,0"
+                        Padding="15,50,15,15"
+                        Background="{StaticResource ForegroundLightBrush}"
+                        CornerRadius="10">
+                        <StackPanel>
+                            <TextBlock
+                                FontFamily="{StaticResource HarOsRegular}"
+                                FontSize="{StaticResource FontSizeLarge}"
+                                Foreground="{StaticResource BackgroundOrgenBrush}"
+                                Text="Registration Page!" />
+                            <TextBlock
+                                Margin="0,20,0,20"
+                                FontSize="{StaticResource FontSizeRegular}"
+                                Foreground="{StaticResource PrimaryWhiteColor}"
+                                Text="register for Chat App!" />
+                            <TextBox
+                                local:WhetherGetFocuse.Value="True"
+                                Tag="Email"
+                                Text="{Binding Path=Email}" />
+                            <PasswordBox
+                                x:Name="PasswordText"
+                                Margin="0,0,0,20"
+                                Tag="Password" />
+                            <Button
+                                HorizontalAlignment="Center"
+                                local:IsBusyAttachedProperty.Value="{Binding Path=RegisterIsRuning}"
+                                Command="{Binding Path=RegisterCommand}"
+                                CommandParameter="{Binding ElementName=Page}"
+                                Content="Register"
+                                IsDefault="True" />
+                        </StackPanel>
+                    </Border>
+
+                    <!--  切换按钮  -->
+                    <Button
+                        HorizontalAlignment="Center"
+                        Command="{Binding Path=LoginPageCommand}"
+                        Content="I already have an account.!"
+                        FontSize="{StaticResource FontSizeSmall}"
+                        Style="{StaticResource TextButton}" />
+
+
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+    </Border>
+</local:BasePage>

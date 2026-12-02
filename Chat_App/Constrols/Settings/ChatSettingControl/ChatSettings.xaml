@@ -1,0 +1,50 @@
+﻿<UserControl x:Class="Chat_App.ChatSettings"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:Chat_App"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             d:DesignHeight="300"
+             d:DesignWidth="300"
+             mc:Ignorable="d">
+    <Border Padding="20"
+            Background="{StaticResource ForegroundLightBrush}">
+
+
+        <Grid>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0"
+                  Height="50">
+
+                <!--  退回按钮  -->
+                <Button Height="{Binding Path=Height, RelativeSource={RelativeSource AncestorType=Grid}}"
+                        HorizontalAlignment="Left"
+                        Command="{Binding Path=CloseCommand}"
+                        Content="{StaticResource FontAwesomeArrowLeftIcon}"
+                        FontFamily="{StaticResource FontAwesome}"
+                        Style="{StaticResource IconGrowButton}"
+                        Tag="Back" />
+
+                <TextBlock HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           FontSize="{StaticResource FontSizeRegular}">
+                    <Run FontFamily="{StaticResource FontAwesome}"
+                         FontSize="{StaticResource FontSizeRegular}"
+                         Foreground="{StaticResource BackgroundOrgenBrush}"
+                         Text="{StaticResource FontAwesomeChatIcon}" />
+                    <Run FontFamily="{StaticResource HarOsRegular}"
+                         Text="ChatSetting" />
+                </TextBlock>
+
+            </Grid>
+
+
+        </Grid>
+
+    </Border>
+</UserControl>

@@ -1,0 +1,63 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--  背景颜色  -->
+    <!--#region Background-->
+
+    <Color x:Key="BackgroundLight">#efefef</Color>
+    <SolidColorBrush x:Key="BackgroundLightBrush"
+                     Color="{StaticResource BackgroundLight}" />
+
+    <Color x:Key="BackgroundVeryLight">#fafafa</Color>
+    <SolidColorBrush x:Key="BackgroundVeryLightBrush"
+                     Color="{StaticResource BackgroundVeryLight}" />
+
+    <Color x:Key="IconWindowButton">#B4CDCD</Color>
+    <SolidColorBrush x:Key="IconWindowButtonBrush"
+                     Color="{StaticResource IconWindowButton}" />
+
+    <Color x:Key="TransparentColor">#00000000</Color>
+    <SolidColorBrush x:Key="TransparentColorBrush"
+                     Color="{StaticResource TransparentColor}" />
+
+    <Color x:Key="BackgroundSmallBlack">#1f2020</Color>
+    <SolidColorBrush x:Key="BackgroundSmallBlackBrush"
+                     Color="{StaticResource BackgroundSmallBlack}" />
+
+    <Color x:Key="SecundaryBackgroundColor">#EDF4FF</Color>
+    <SolidColorBrush x:Key="SecundaryBackgroundColorBrush"
+                     Color="{StaticResource SecundaryBackgroundColor}" />
+    <!--#endregion-->
+
+    <!--  前景颜色  -->
+    <!--#region Foreground-->
+    <Color x:Key="ForegroundMain">#686868</Color>
+    <SolidColorBrush x:Key="ForegroundMainBrush"
+                     Color="{StaticResource ForegroundMain}" />
+
+    <Color x:Key="ForegroundVeryDark">#000000</Color>
+    <SolidColorBrush x:Key="ForegroundVeryDarkBrush"
+                     Color="{StaticResource ForegroundVeryDark}" />
+
+    <Color x:Key="ForegroundLight">#ffffff</Color>
+    <SolidColorBrush x:Key="ForegroundLightBrush"
+                     Color="{StaticResource ForegroundLight}" />
+
+    <Color x:Key="BackgroundOrgen">#E67A00</Color>
+    <SolidColorBrush x:Key="BackgroundOrgenBrush"
+                     Color="{StaticResource BackgroundOrgen}" />
+
+    <Color x:Key="BackgroundBlue">#5B8DEF</Color>
+    <SolidColorBrush x:Key="BackgroundBlueBrush"
+                     Color="{StaticResource BackgroundBlue}" />
+
+    <Color x:Key="BackgroundVeryLightBlue">#e3e5f3</Color>
+    <SolidColorBrush x:Key="BackgroundVeryLightBlueBrush"
+                     Color="{StaticResource BackgroundVeryLightBlue}" />
+
+    <Color x:Key="BackgroundLightSteelBlue3">#ADD8E6</Color>
+    <SolidColorBrush x:Key="BackgroundLightSteelBlue3Brush"
+                     Color="{StaticResource BackgroundLightSteelBlue3}" />
+    <!--#endregion-->
+
+</ResourceDictionary>

@@ -1,0 +1,56 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <FontFamily x:Key="HarOsRegular">pack://appliction;,,,/Fonts/#JetBrains Mono Regular</FontFamily>
+    <FontFamily x:Key="HarOsThin">pack://appliction;,,,/Fonts/#JetBrains Mono Thin</FontFamily>
+    <FontFamily x:Key="HarOsBold">pack://appliction;,,,/Fonts/#JetBrains Mono SemiBold</FontFamily>
+    <FontFamily x:Key="FontAwesome">pack://appliction;,,,/Fonts/#Font Awesome 7 Free Solid</FontFamily>
+
+    <!--  设置所有控件的字体设置基本的字体  -->
+    <Style x:Key="BaseFontStyle"
+           TargetType="{x:Type Control}">
+        <Setter Property="FontFamily" Value="{StaticResource HarOsRegular}" />
+    </Style>
+
+    <!--  设置Text类的字体  -->
+    <Style x:Key="BaseTextFontStyle"
+           TargetType="{x:Type TextBlock}">
+        <Setter Property="FontFamily" Value="{StaticResource HarOsRegular}" />
+    </Style>
+
+    <!--  为所需要的控件设置字体  -->
+    <Style BasedOn="{StaticResource BaseFontStyle}"
+           TargetType="{x:Type Button}" />
+    <Style BasedOn="{StaticResource BaseFontStyle}"
+           TargetType="{x:Type Label}" />
+    <Style BasedOn="{StaticResource BaseTextFontStyle}"
+           TargetType="{x:Type TextBlock}" />
+    <Style BasedOn="{StaticResource BaseFontStyle}"
+           TargetType="{x:Type TextBox}" />
+    <Style BasedOn="{StaticResource BaseFontStyle}"
+           TargetType="{x:Type ListView}" />
+
+    <!--  字体的大小  -->
+    <system:Double x:Key="FontSizeRegular">20</system:Double>
+    <system:Double x:Key="FontSizeVerySmall">10</system:Double>
+    <system:Double x:Key="FontSizeSmall">15</system:Double>
+    <system:Double x:Key="FontSizeLarge">30</system:Double>
+
+
+    <!--  IconButton的内容  -->
+    <system:String x:Key="FontAwesomeChatIcon">&#xf075;</system:String>
+    <system:String x:Key="FontAwesomeUserIcon">&#xf007;</system:String>
+    <system:String x:Key="FontAwesomePicureIcon">&#xf302;</system:String>
+    <system:String x:Key="FontAwesomeCogIcon">&#xf4fe;</system:String>
+    <system:String x:Key="FontAwesomeSearchIcon">&#xf002;</system:String>
+    <system:String x:Key="FontAwesomeBarsIcon">&#xf0c9;</system:String>
+    <system:String x:Key="FontAwesomeAttachedIcon">&#xf127;</system:String>
+    <system:String x:Key="FontAwesomeSmeilIcon">&#xf118;</system:String>
+    <system:String x:Key="FontAwesomeArrowLeftIcon">&#xf100;</system:String>
+    <system:String x:Key="FontAwesomeMoveIcon">&#xf271;</system:String>
+    <system:String x:Key="FontAwesomeSaveIcon">&#xf019;</system:String>
+    <system:String x:Key="FontAwesomeCancelIcon">&#xf410;</system:String>
+
+
+</ResourceDictionary>

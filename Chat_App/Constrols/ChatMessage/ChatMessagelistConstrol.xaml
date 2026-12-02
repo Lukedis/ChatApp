@@ -1,0 +1,24 @@
+﻿<UserControl x:Class="Chat_App.ChatMessagelistConstrol"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:Chat_App"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+    <Grid VerticalAlignment="Bottom"
+          d:DataContext="{x:Static local:ChatMessageListDesignModel.Instance}">
+        <Border CornerRadius="20">
+            <ScrollViewer local:AutoScrollToBottomProperty.Value="True"
+                          local:ScrollToBottomOnLoadProperty.Value="True"
+                          VerticalScrollBarVisibility="Auto">
+                <ItemsControl ItemsSource="{Binding Path=FilterItems}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <local:ChatMessageListItemConstrol local:IsAnimationSlideInFromButtomOnLoadProperty.Value="{Binding Path=NewItem}" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </Border>
+    </Grid>
+</UserControl>
